@@ -1,29 +1,6 @@
 class Main {
   public static void main(String[] args) {
-
-    //Use the // to create single line comments to either add info or to take out code for debugging
-
-    System.out.println("Hello world!");
-
-   //MATH TIME!
-
-    //What are the math operators that we can use?
-    //+ - * / %
-
-    //Try doing some math operations with numbers. How can we check to see if the math worked?
-
-    //Create codes that will print the following:
-
-    //Odd integers from 1 to 100, inclusive of both
-
-
-
-    //All multiples of 3 from 1 to 100
-
-
-
-
-    //Starting at 1000, print on the same line (with a - [hypthen] between each) all of the numbers that end in 0 going down to 0
+     //Starting at 1000, print on the same line (with a - [hypthen] between each) all of the numbers that end in 0 going down to 0
     int grade = 10;
     int age = 15;
     int born = 2009;
@@ -38,22 +15,33 @@ class Main {
 
 
     System.out.println(grade);
-    System.out.println("1"+"2");
-
-    for (int i = 1; i <100 ; i+=2) {
-    System.out.println(i);
-
-
-    }
-    for (int i = 0; i <100 ; i+=3) {
-    System.out.println(i);
-
-
-
-
-    }
-
     
-  
+    System.out.println(20+2);
+    System.out.println(21%2);
+    System.out.println(5*2);
+    
+    System.out.print("Odd number :");
+    for (int i = 1; i <100 ; i+=2) {
+    System.out.print(i);
+    System.out.print("-");
   }
+    
+    System.out.println(".");
+    System.out.println(".");
+    System.out.print("Multiples of 3 :");
+    for (int x = 0; x <100 ; x+=3) {
+    System.out.print(x);
+    System.out.print("-"); }
+
+    System.out.println(".");
+    System.out.println(".");
+
+
+    System.out.print("thousand to 0:");
+    for (int i = 1000; i >=0 ; i-=10) {
+    System.out.print(i);
+    System.out.print("-");
+  }
+
+}
 }
